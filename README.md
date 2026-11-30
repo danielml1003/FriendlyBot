@@ -60,6 +60,8 @@ db.py           SQLite storage (bot.db), used for todos, study time and reminder
 cogs/general.py /ping, /help
 cogs/gaming.py  /roll, /coinflip, /pick, /teams, /lfg
 cogs/study.py   /pomodoro, /studystats, /leaderboard, /todo, /remind
+openspec/       specs (what the bot does) and planned changes, see "Planning changes with OpenSpec"
+.agents/skills/ OpenSpec skills for AI assistants (.claude/skills links to them)
 ```
 
 ## Adding your own command
@@ -76,6 +78,30 @@ For a whole new feature area, create `cogs/yourthing.py` (copy `general.py` as a
 ## Good to know
 - Todos, study time and reminders are saved in `bot.db`, so they survive restarts. Pomodoro timers that are running and LFG buttons don't: if the bot restarts, they stop.
 - With `GUILD_ID` set, the bot works only in that one server. To use it in several servers, leave `GUILD_ID` empty. New or changed commands can then take a few minutes to appear, and you may need to restart Discord (Ctrl+R).
+
+## Planning changes with OpenSpec
+This project uses [OpenSpec](https://github.com/Fission-AI/OpenSpec), so you and your AI assistant agree on what to build before writing code.
+
+- `openspec/specs/` describes what the bot does today, one folder per feature (pomodoro, lfg, reminders, ...).
+- `openspec/changes/` holds planned changes that aren't built yet.
+
+**One-time setup** (needs Node.js 22.20+):
+```bash
+npm install -g @fission-ai/openspec@latest
+```
+
+Then, inside the project folder, refresh the AI skills. On Windows this step also repairs them after cloning.
+```bash
+openspec update
+```
+
+**Adding a feature** (in Claude Code):
+1. `/openspec-explore`: think an idea through first (optional).
+2. `/openspec-propose add-study-streaks`: writes the plan (proposal, spec changes, design, tasks). Read it and ask for changes.
+3. `/openspec-apply-change`: builds it, following the tasks.
+4. `/openspec-archive-change`: when it's done, merges the spec changes into `openspec/specs/`.
+
+Check the specs with `openspec validate --all`, or browse everything with `openspec view`.
 
 ## License
 GPL-3.0. See [LICENSE](LICENSE).
