@@ -1,0 +1,116 @@
+{
+ "type": "tft-champion",
+ "version": "16.24.1",
+ "data": {
+  "DA_Kennen19": {
+   "id": "DA_Kennen19",
+   "name": "Kennen",
+   "tier": 1,
+   "cost": 1,
+   "image": {
+    "full": "DA_Kennen19_Splash.png",
+    "icon": "DA_Kennen19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Gnar19": {
+   "id": "DA_Gnar19",
+   "name": "Gnar",
+   "tier": 1,
+   "cost": 1,
+   "image": {
+    "full": "DA_Gnar19_Splash.png",
+    "icon": "DA_Gnar19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Ashe19": {
+   "id": "DA_Ashe19",
+   "name": "Ashe",
+   "tier": 2,
+   "cost": 2,
+   "image": {
+    "full": "DA_Ashe19_Splash.png",
+    "icon": "DA_Ashe19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Ezreal19": {
+   "id": "DA_Ezreal19",
+   "name": "Ezreal",
+   "tier": 2,
+   "cost": 2,
+   "image": {
+    "full": "DA_Ezreal19_Splash.png",
+    "icon": "DA_Ezreal19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Ekko19": {
+   "id": "DA_Ekko19",
+   "name": "Ekko",
+   "tier": 3,
+   "cost": 3,
+   "image": {
+    "full": "DA_Ekko19_Splash.png",
+    "icon": "DA_Ekko19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Bard19": {
+   "id": "DA_Bard19",
+   "name": "Bard",
+   "tier": 3,
+   "cost": 3,
+   "image": {
+    "full": "DA_Bard19_Splash.png",
+    "icon": "DA_Bard19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_19_Ahri": {
+   "id": "DA_19_Ahri",
+   "name": "Ahri",
+   "tier": 4,
+   "cost": 4,
+   "image": {
+    "full": "DA_19_Ahri_Splash.png",
+    "icon": "DA_19_Ahri.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Garen19": {
+   "id": "DA_Garen19",
+   "name": "Garen",
+   "tier": 4,
+   "cost": 4,
+   "image": {
+    "full": "DA_Garen19_Splash.png",
+    "icon": "DA_Garen19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Aphelios19": {
+   "id": "DA_Aphelios19",
+   "name": "Aphelios",
+   "tier": 5,
+   "cost": 5,
+   "image": {
+    "full": "DA_Aphelios19_Splash.png",
+    "icon": "DA_Aphelios19.png",
+    "group": "tft-champion"
+   }
+  },
+  "DA_Gwen19": {
+   "id": "DA_Gwen19",
+   "name": "Gwen",
+   "tier": 5,
+   "cost": 5,
+   "image": {
+    "full": "DA_Gwen19_Splash.png",
+    "icon": "DA_Gwen19.png",
+    "group": "tft-champion"
+   }
+  }
+ }
+}

@@ -37,6 +37,8 @@ tft/ddragon.py  Data Dragon: versions, names, costs, icon download cache
 tft/stats.py    pure functions: Riot ID parsing, rank ordering, profile
                 stats, unit ordering, Double Up placement
 tft/cards.py    Pillow drawing: profile, last game, ladder; text fallbacks
+tft/service.py  player lookups with the caching from decision 5 (added
+                while building, so changes 2 and 3 can reuse it too)
 cogs/tft.py     /tft commands: input checks, defer, call the above, reply
 ```
 **Why:** changes 2 and 3 reuse everything except the cog, and pure functions in `stats.py` are easy to test.
@@ -88,7 +90,8 @@ The match ID list can't be filtered to Ranked reliably, so the profile looks at 
 On startup, and then once a day, `ddragon.py` reads `versions.json` and loads the English `tft-champion`, `tft-trait`, `tft-item`, `tft-augments`, and `tft-queues` JSON files for the latest version. Icons are downloaded only when a card needs them and are cached on disk under `cache/ddragon/<version>/` (ignored by git).
 - Set 19.1 removed spritesheets and gave champions an `icon` key, so we load individual image files, which suits us.
 - Costs come from `tft-champion.json`, because the match data's `rarity` field doesn't equal cost (Riot's docs say so).
-- Unknown IDs (for example, a brand-new patch) show a cleaned-up ID as the name (`TFT19_Jinx` → `Jinx`) and an empty tile. The card still draws.
+- Data Dragon's IDs don't always match the match data's. Since Set 19.1, Data Dragon uses forms like `DA_Ziggs19`, `DA_19_Ahri`, and `DA_InfinityEdge`, where the match API has used `TFT19_Ziggs` and `TFT_Item_InfinityEdge`. Lookups try the exact ID first, then a normalized form with set prefixes, set numbers, `Item_`/`Augment_`, and underscores removed (`ziggs`, `infinityedge`).
+- Unknown IDs (for example, a brand-new patch) show a cleaned-up ID as the name (`TFT19_BrandNewChamp` → `Brand New Champ`) and an empty tile. The card still draws.
 
 ### 8. Cards with Pillow, drawn off the event loop
 - The three layouts are drawn at about 1200 px wide so they look sharp on phones. Unit tiles get a border colored by cost (1 grey, 2 green, 3 blue, 4 purple, 5 gold), stars above, and item icons below. Traits use their style tier (bronze, silver, gold, prismatic), and only active traits are shown.
@@ -100,7 +103,7 @@ On startup, and then once a day, `ddragon.py` reads `versions.json` and loads th
 Cheap checks happen before deferring, so their replies can be private: no key configured, invalid Riot ID, unlinked player, ladder outside a server. Then the bot calls `defer(thinking=True)` and loads the data.
 - On success, the card replaces the "thinking" message.
 - On a Riot error after deferring, the bot deletes the thinking message and sends an ephemeral followup, so error messages stay private.
-- Link and unlink are deferred ephemerally, because their replies are always private.
+- Link is deferred ephemerally, because its reply is always private. Unlink makes no Riot call, so it answers privately straight away.
 
 ### 10. Tests
 Add `pytest` in a new `requirements-dev.txt` and a `tests/` folder:

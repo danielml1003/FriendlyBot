@@ -1,0 +1,70 @@
+{
+ "type": "tft-item",
+ "version": "16.24.1",
+ "data": {
+  "DA_InfinityEdge": {
+   "id": "DA_InfinityEdge",
+   "name": "Infinity Edge",
+   "image": {
+    "full": "DA_InfinityEdge.png",
+    "group": "tft-item"
+   }
+  },
+  "DA_GuinsoosRageblade": {
+   "id": "DA_GuinsoosRageblade",
+   "name": "Guinsoo's Rageblade",
+   "image": {
+    "full": "DA_GuinsoosRageblade.png",
+    "group": "tft-item"
+   }
+  },
+  "DA_JeweledGauntlet": {
+   "id": "DA_JeweledGauntlet",
+   "name": "Jeweled Gauntlet",
+   "image": {
+    "full": "DA_JeweledGauntlet.png",
+    "group": "tft-item"
+   }
+  },
+  "DA_BlueBuff": {
+   "id": "DA_BlueBuff",
+   "name": "Blue Buff",
+   "image": {
+    "full": "DA_BlueBuff.png",
+    "group": "tft-item"
+   }
+  },
+  "DA_WarmogsArmor": {
+   "id": "DA_WarmogsArmor",
+   "name": "Warmog's Armor",
+   "image": {
+    "full": "DA_WarmogsArmor.png",
+    "group": "tft-item"
+   }
+  },
+  "DA_GargoyleStoneplate": {
+   "id": "DA_GargoyleStoneplate",
+   "name": "Gargoyle Stoneplate",
+   "image": {
+    "full": "DA_GargoyleStoneplate.png",
+    "group": "tft-item"
+   }
+  },
+  "DA_LastWhisper": {
+   "id": "DA_LastWhisper",
+   "name": "Last Whisper",
+   "image": {
+    "full": "DA_LastWhisper.png",
+    "group": "tft-item"
+   }
+  },
+  "DA_SpearOfShojin": {
+   "id": "DA_SpearOfShojin",
+   "name": "Spear of Shojin",
+   "image": {
+    "full": "DA_SpearOfShojin.png",
+    "group": "tft-item"
+   }
+  }
+ }
+}

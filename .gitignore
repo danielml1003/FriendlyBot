@@ -2,3 +2,6 @@
 bot.db
 __pycache__/
 .venv/
+.pytest_cache/
+# Downloaded Riot icons and game data (re-downloaded automatically)
+cache/

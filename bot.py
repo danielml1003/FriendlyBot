@@ -16,7 +16,7 @@ TOKEN = os.getenv("DISCORD_TOKEN")
 GUILD_ID = os.getenv("GUILD_ID", "").strip()
 
 # Each file in cogs/ is a group of commands. Add a new file and list it here to add more features.
-COGS = ["cogs.general", "cogs.gaming", "cogs.study"]
+COGS = ["cogs.general", "cogs.gaming", "cogs.study", "cogs.tft"]
 
 log = logging.getLogger("bot")
 

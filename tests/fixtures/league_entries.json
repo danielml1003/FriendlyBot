@@ -1,0 +1,16 @@
+[
+ {
+  "queueType": "RANKED_TFT_TURBO",
+  "ratedTier": "ORANGE",
+  "ratedRating": 3000
+ },
+ {
+  "queueType": "RANKED_TFT",
+  "tier": "DIAMOND",
+  "rank": "II",
+  "leaguePoints": 64,
+  "wins": 30,
+  "losses": 70,
+  "puuid": "puuid-sam"
+ }
+]

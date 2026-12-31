@@ -1,0 +1,33 @@
+{
+ "type": "tft-augment",
+ "version": "16.24.1",
+ "data": {
+  "DA_19_AimHigh": {
+   "id": "DA_19_AimHigh",
+   "name": "Aim High",
+   "description": "The first 2 times you purchase a unique unlockable 5-cost champion, gain a recommended item for them and 7 gold.",
+   "image": {
+    "full": "DA_19_AimHigh.png",
+    "group": "tft-augment"
+   }
+  },
+  "DA_19_ArcanistCirclet": {
+   "id": "DA_19_ArcanistCirclet",
+   "name": "Arcanist Circlet",
+   "description": "Gain an Arcanist Emblem, a Tear Of The Goddess, a Swain, and a Karthus.",
+   "image": {
+    "full": "DA_19_ArcanistCirclet.png",
+    "group": "tft-augment"
+   }
+  },
+  "DA_19_ChoreographerCrown": {
+   "id": "DA_19_ChoreographerCrown",
+   "name": "Choreographer Crown",
+   "description": "Gain a Choreographer Emblem, an Adaptive Helm, and a Syndra.",
+   "image": {
+    "full": "DA_19_ChoreographerCrown.png",
+    "group": "tft-augment"
+   }
+  }
+ }
+}

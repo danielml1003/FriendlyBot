@@ -1,0 +1,46 @@
+{
+ "type": "tft-trait",
+ "version": "16.24.1",
+ "data": {
+  "DA_Arcanist19": {
+   "id": "DA_Arcanist19",
+   "name": "Arcanist",
+   "image": {
+    "full": "DA_Arcanist19.png",
+    "group": "tft-trait"
+   }
+  },
+  "DA_Bodyguard19": {
+   "id": "DA_Bodyguard19",
+   "name": "Bodyguard",
+   "image": {
+    "full": "DA_Bodyguard19.png",
+    "group": "tft-trait"
+   }
+  },
+  "DA_EDM19": {
+   "id": "DA_EDM19",
+   "name": "EDM",
+   "image": {
+    "full": "DA_EDM19.png",
+    "group": "tft-trait"
+   }
+  },
+  "DA_Heartsteel19": {
+   "id": "DA_Heartsteel19",
+   "name": "Heartsteel",
+   "image": {
+    "full": "DA_Heartsteel19.png",
+    "group": "tft-trait"
+   }
+  },
+  "DA_Encore19": {
+   "id": "DA_Encore19",
+   "name": "Encore",
+   "image": {
+    "full": "DA_Encore19.png",
+    "group": "tft-trait"
+   }
+  }
+ }
+}

@@ -1,0 +1,451 @@
+{
+ "metadata": {
+  "data_version": "6",
+  "match_id": "EUW1_7000000001",
+  "participants": [
+   "puuid-sam",
+   "puuid-player2",
+   "puuid-player3",
+   "puuid-player4",
+   "puuid-player5",
+   "puuid-player6",
+   "puuid-player7",
+   "puuid-player8"
+  ]
+ },
+ "info": {
+  "endOfGameResult": "GameComplete",
+  "gameCreation": 1767100000000,
+  "gameId": 7000000001,
+  "game_datetime": 1767102105300,
+  "game_length": 2105.3,
+  "game_version": "Version 16.24.1",
+  "mapId": 22,
+  "queueId": 1100,
+  "queue_id": 1100,
+  "tft_game_type": "standard",
+  "tft_set_core_name": "TFTSet19",
+  "tft_set_number": 19,
+  "participants": [
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh",
+     "TFT19_Augment_ArcanistCirclet",
+     "TFT19_Augment_ChoreographerCrown"
+    ],
+    "gold_left": 12,
+    "last_round": 38,
+    "level": 9,
+    "placement": 1,
+    "players_eliminated": 3,
+    "puuid": "puuid-sam",
+    "riotIdGameName": "Sam",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 2105.3,
+    "total_damage_to_players": 142,
+    "win": true,
+    "traits": [
+     {
+      "name": "TFT19_Arcanist",
+      "num_units": 4,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 4
+     },
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "TFT19_EDM",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "TFT19_Heartsteel",
+      "num_units": 5,
+      "style": 3,
+      "tier_current": 3,
+      "tier_total": 4
+     },
+     {
+      "name": "TFT19_SomethingNew",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 2
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Kennen",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 3
+     },
+     {
+      "character_id": "TFT19_Ahri",
+      "itemNames": [
+       "TFT_Item_JeweledGauntlet",
+       "TFT_Item_BlueBuff",
+       "TFT_Item_SpearOfShojin"
+      ],
+      "name": "",
+      "rarity": 4,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ezreal",
+      "itemNames": [
+       "TFT_Item_InfinityEdge"
+      ],
+      "name": "",
+      "rarity": 1,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Garen",
+      "itemNames": [
+       "TFT_Item_WarmogsArmor",
+       "TFT_Item_GargoyleStoneplate"
+      ],
+      "name": "",
+      "rarity": 4,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Bard",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Aphelios",
+      "itemNames": [
+       "TFT_Item_GuinsoosRageblade",
+       "TFT_Item_LastWhisper"
+      ],
+      "name": "",
+      "rarity": 6,
+      "tier": 1
+     },
+     {
+      "character_id": "TFT19_Gwen",
+      "itemNames": [],
+      "name": "",
+      "rarity": 6,
+      "tier": 1
+     },
+     {
+      "character_id": "TFT19_Ekko",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_BrandNewChamp",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 1
+     }
+    ]
+   },
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh"
+    ],
+    "gold_left": 2,
+    "last_round": 32,
+    "level": 8,
+    "placement": 2,
+    "players_eliminated": 0,
+    "puuid": "puuid-player2",
+    "riotIdGameName": "Player2",
+    "riotIdTagline": "TEST",
+    "time_eliminated": 1680.0,
+    "total_damage_to_players": 60,
+    "win": true,
+    "traits": [
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Gnar",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ashe",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     }
+    ]
+   },
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh"
+    ],
+    "gold_left": 2,
+    "last_round": 33,
+    "level": 8,
+    "placement": 3,
+    "players_eliminated": 0,
+    "puuid": "puuid-player3",
+    "riotIdGameName": "Player3",
+    "riotIdTagline": "TEST",
+    "time_eliminated": 1620.0,
+    "total_damage_to_players": 60,
+    "win": true,
+    "traits": [
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Gnar",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ashe",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     }
+    ]
+   },
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh"
+    ],
+    "gold_left": 2,
+    "last_round": 34,
+    "level": 8,
+    "placement": 4,
+    "players_eliminated": 0,
+    "puuid": "puuid-player4",
+    "riotIdGameName": "Player4",
+    "riotIdTagline": "TEST",
+    "time_eliminated": 1560.0,
+    "total_damage_to_players": 60,
+    "win": true,
+    "traits": [
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Gnar",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ashe",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     }
+    ]
+   },
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh"
+    ],
+    "gold_left": 2,
+    "last_round": 35,
+    "level": 8,
+    "placement": 5,
+    "players_eliminated": 0,
+    "puuid": "puuid-player5",
+    "riotIdGameName": "Player5",
+    "riotIdTagline": "TEST",
+    "time_eliminated": 1500.0,
+    "total_damage_to_players": 60,
+    "win": false,
+    "traits": [
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Gnar",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ashe",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     }
+    ]
+   },
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh"
+    ],
+    "gold_left": 2,
+    "last_round": 36,
+    "level": 8,
+    "placement": 6,
+    "players_eliminated": 0,
+    "puuid": "puuid-player6",
+    "riotIdGameName": "Player6",
+    "riotIdTagline": "TEST",
+    "time_eliminated": 1440.0,
+    "total_damage_to_players": 60,
+    "win": false,
+    "traits": [
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Gnar",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ashe",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     }
+    ]
+   },
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh"
+    ],
+    "gold_left": 2,
+    "last_round": 37,
+    "level": 8,
+    "placement": 7,
+    "players_eliminated": 0,
+    "puuid": "puuid-player7",
+    "riotIdGameName": "Player7",
+    "riotIdTagline": "TEST",
+    "time_eliminated": 1380.0,
+    "total_damage_to_players": 60,
+    "win": false,
+    "traits": [
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Gnar",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ashe",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     }
+    ]
+   },
+   {
+    "augments": [
+     "TFT19_Augment_AimHigh"
+    ],
+    "gold_left": 2,
+    "last_round": 38,
+    "level": 8,
+    "placement": 8,
+    "players_eliminated": 0,
+    "puuid": "puuid-player8",
+    "riotIdGameName": "Player8",
+    "riotIdTagline": "TEST",
+    "time_eliminated": 1320.0,
+    "total_damage_to_players": 60,
+    "win": false,
+    "traits": [
+     {
+      "name": "TFT19_Bodyguard",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     }
+    ],
+    "units": [
+     {
+      "character_id": "TFT19_Gnar",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "TFT19_Ashe",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     }
+    ]
+   }
+  ]
+ }
+}
