@@ -73,7 +73,8 @@ class FriendlyBot(commands.Bot):
 def main():
     if not TOKEN or TOKEN == "paste-your-token-here":
         raise SystemExit("DISCORD_TOKEN is missing. Copy .env.example to .env and paste your bot token into it.")
-    FriendlyBot().run(TOKEN)
+    # root_logger=True shows our own log lines (like "Logged in as ...") next to discord.py's.
+    FriendlyBot().run(TOKEN, root_logger=True)
 
 
 if __name__ == "__main__":
