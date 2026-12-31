@@ -1,0 +1,15 @@
+[
+ {
+  "puuid": "puuid-player1",
+  "queueType": "RANKED_TFT",
+  "tier": "CHALLENGER",
+  "rank": "I",
+  "leaguePoints": 1581,
+  "wins": 165,
+  "losses": 64,
+  "veteran": true,
+  "inactive": false,
+  "freshBlood": false,
+  "hotStreak": true
+ }
+]

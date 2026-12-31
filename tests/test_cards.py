@@ -164,3 +164,13 @@ def test_card_or_embed_falls_back_when_icons_unreachable(static):
 
     result = asyncio.run(run())
     assert isinstance(result["embed"], discord.Embed) and result["embed"].title == "Ranked · 1st"
+
+
+def test_trait_style_names_follow_riot_numbering(static):
+    """Riot's style: 1 bronze, 2 silver, 3 unique (1/1 trait), 4 gold, 5 prismatic (checked on real matches)."""
+    card = cards.build_last_game("Sam#EUW", "EUW", load("match_ranked.json"), "puuid-sam", static)
+    card.traits = [cards.TraitView("a", "Gold", 6, 4), cards.TraitView("b", "Solo", 1, 3),
+                   cards.TraitView("c", "Silver", 4, 2), cards.TraitView("d", "Shiny", 9, 5)]
+    traits = next(f.value for f in cards.last_game_embed(card).fields if f.name == "Traits")
+    assert traits == "6 Gold (gold), 1 Solo, 4 Silver (silver), 9 Shiny (prismatic)"
+    assert cards.STYLE_COLORS[4] != cards.STYLE_COLORS[5]

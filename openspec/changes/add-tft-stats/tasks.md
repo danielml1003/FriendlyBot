@@ -8,7 +8,7 @@
 
 ## 2. Pure TFT logic (`tft/stats.py`)
 
-- [ ] 2.1 Add a trimmed real TFT match JSON (one Ranked, one Double Up) under `tests/fixtures/`, with the other players' Riot IDs replaced by placeholders; verify the fixtures load with `json.load`
+- [x] 2.1 Add a trimmed real TFT match JSON (one Ranked, one Double Up) under `tests/fixtures/`, with the other players' Riot IDs replaced by placeholders; verify the fixtures load with `json.load`
 - [x] 2.2 Implement Riot ID parsing (`Name#TAG`, trimmed, rejects a missing name or tag) and verify with unit tests for valid, missing-tag, empty-name and extra-space inputs
 - [x] 2.3 Implement rank ordering (tier, then division, then LP; Master and above have no division; unranked last; equal ranks tie) and verify with unit tests, including the ladder-order scenario from the spec
 - [x] 2.4 Implement profile stats over up to 20 ranked games (games, firsts, top-4 rate, average placement to one decimal, top 3 active traits) and verify with unit tests for the "3 firsts / 11 top-4 / sum 76" scenario, the 7-game scenario, and zero games
@@ -19,7 +19,7 @@
 - [x] 3.1 Implement the region routing table (EUW, EUNE, TR, NA, KR → platform and regional hosts) and verify with a unit test that each region maps to the hosts in design.md
 - [x] 3.2 Implement the per-host rate limiter (20 per 1 s and 100 per 120 s windows) and verify with a unit test using a fake clock that request 101 within 2 minutes waits
 - [x] 3.3 Implement the async client for the five endpoints, with a 10 s timeout, 429 Retry-After pause plus one retry, and error mapping (401/403 → key error, 404 → not found, 5xx/timeout/repeated 429 → unavailable); verify with tests against a local fake aiohttp server
-- [ ] 3.4 Run a manual check with a real development key: look up a known EUW Riot ID, its rank and one match; verify the responses parse into the fields `stats.py` uses, and fix field names if they differ
+- [x] 3.4 Run a manual check with a real development key: look up a known EUW Riot ID, its rank and one match; verify the responses parse into the fields `stats.py` uses, and fix field names if they differ
 
 ## 4. Storage (`db.py`)
 

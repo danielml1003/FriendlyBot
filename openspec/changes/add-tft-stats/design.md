@@ -91,10 +91,12 @@ On startup, and then once a day, `ddragon.py` reads `versions.json` and loads th
 - Set 19.1 removed spritesheets and gave champions an `icon` key, so we load individual image files, which suits us.
 - Costs come from `tft-champion.json`, because the match data's `rarity` field doesn't equal cost (Riot's docs say so).
 - Data Dragon's IDs don't always match the match data's. Since Set 19.1, Data Dragon uses forms like `DA_Ziggs19`, `DA_19_Ahri`, and `DA_InfinityEdge`, where the match API has used `TFT19_Ziggs` and `TFT_Item_InfinityEdge`. Lookups try the exact ID first, then a normalized form with set prefixes, set numbers, `Item_`/`Augment_`, and underscores removed (`ziggs`, `infinityedge`).
+- Checked live on EUW in December 2026: real matches now use the same `DA_...` IDs as Data Dragon, and all 476 champion, item and trait IDs in the checked games matched exactly. The normalized matching stays as a safety net for older matches and future sets.
 - Unknown IDs (for example, a brand-new patch) show a cleaned-up ID as the name (`TFT19_BrandNewChamp` → `Brand New Champ`) and an empty tile. The card still draws.
 
 ### 8. Cards with Pillow, drawn off the event loop
 - The three layouts are drawn at about 1200 px wide so they look sharp on phones. Unit tiles get a border colored by cost (1 grey, 2 green, 3 blue, 4 purple, 5 gold), stars above, and item icons below. Traits use their style tier (bronze, silver, gold, prismatic), and only active traits are shown.
+- Riot's trait `style` numbers, checked on 72 real matches: 1 bronze, 2 silver, 3 unique (a one-champion trait, always 1/1), 4 gold, 5 prismatic. Unique traits get their own orange badge.
 - Drawing runs in `asyncio.to_thread` so the bot stays responsive.
 - The font is Pillow's built-in scalable default (`ImageFont.load_default(size=...)`, Pillow 10.1+), so there are no font files to ship. We can switch to a bundled open-licence font later if we want a different look.
 - Any exception while drawing or downloading icons falls back to an embed built from the same data object, so cards and embeds can't drift apart.
@@ -123,7 +125,7 @@ Add `pytest` in a new `requirements-dev.txt` and a `tests/` folder:
 - **[Personal key approval takes time]** → Build and test with a development key. The "key needs renewing" message makes its daily expiry obvious.
 - **[Burst of new players hits the 100 per 2 minutes limit]** → Background prefetch after linking, plus a shared limiter. Cards may take up to a minute the first time, but the bot never exceeds the limit.
 - **[Riot ID ownership isn't verified (no Riot Sign-On on personal keys)]** → One user per account and one account per user, with unlink available. An honor system is acceptable for a private friends' server.
-- **[Double Up placement mapping]** → We assume team placement = ceil(individual placement / 2). A task verifies this against a real Double Up match before shipping.
+- **[Double Up placement mapping]** → We assume team placement = ceil(individual placement / 2). Confirmed on a real EUW Double Up match: teammates (same `partner_group_id`) always hold neighbouring placements (1-2, 3-4, 5-6, 7-8). `tests/test_real_fixtures.py` keeps checking it.
 - **[Data Dragon format changes between sets (as in Set 19.1)]** → Lookups tolerate missing data, and the text fallback keeps commands working.
 - **[Image drawing is slow on weak hardware]** → Cards are drawn in a worker thread, icons are cached, and card sizes stay modest.
 - **[`tft_matches` grows over time]** → About 20 KB per match. A few thousand matches is tens of MB, which is fine for now. Change 3 will add pruning by patch.

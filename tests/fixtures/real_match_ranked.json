@@ -1,0 +1,1325 @@
+{
+ "metadata": {
+  "data_version": "6",
+  "match_id": "EUW1_1000000001",
+  "participants": [
+   "puuid-player1",
+   "puuid-player2",
+   "puuid-player3",
+   "puuid-player4",
+   "puuid-player5",
+   "puuid-player6",
+   "puuid-player7",
+   "puuid-player8"
+  ]
+ },
+ "info": {
+  "endOfGameResult": "GameComplete",
+  "gameCreation": 1798596428150,
+  "gameId": 1000000001,
+  "game_datetime": 1798598535008,
+  "matchId": "EUW1_1000000001",
+  "game_length": 2103.197021484375,
+  "game_version": "TFT Unreal Version ?.?.?.?",
+  "mapId": 22,
+  "participants": [
+   {
+    "gold_left": 2,
+    "last_round": 35,
+    "level": 8,
+    "placement": 1,
+    "players_eliminated": 0,
+    "puuid": "puuid-player1",
+    "riotIdGameName": "Player1",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 2103.196965496987,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Qiyana19",
+      "itemNames": [
+       "DA_HandOfJustice",
+       "DA_HandOfJustice",
+       "DA_EdgeOfNight"
+      ],
+      "name": "",
+      "rarity": 1,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Evelynn19",
+      "itemNames": [
+       "DA_SpearOfShojin",
+       "DA_StrikersFlail",
+       "DA_JeweledGauntlet"
+      ],
+      "name": "",
+      "rarity": 2,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Kennen19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Ekko19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Gragas19",
+      "itemNames": [
+       "DA_Crownguard",
+       "DA_Evenshroud",
+       "DA_HandOfJustice"
+      ],
+      "name": "",
+      "rarity": 1,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Aurora19",
+      "itemNames": [
+       "DA_RedBuff",
+       "DA_StrikersFlail",
+       "DA_RabadonsDeathcap"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Rell19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 4,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Leona19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 3,
+      "tier": 1
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Renegade19",
+      "num_units": 3,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Bodyguard19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Juggernaut19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_IonicSpark19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_KDA19",
+      "num_units": 7,
+      "style": 2,
+      "tier_current": 3,
+      "tier_total": 7
+     },
+     {
+      "name": "DA_Manager19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Prodigy19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_TrueDamage19",
+      "num_units": 3,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 6
+     },
+     {
+      "name": "DA_Rell19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     },
+     {
+      "name": "DA_RnB19",
+      "num_units": 1,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_Collab19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 2
+     }
+    ],
+    "win": true
+   },
+   {
+    "gold_left": 8,
+    "last_round": 35,
+    "level": 9,
+    "placement": 2,
+    "players_eliminated": 0,
+    "puuid": "puuid-player2",
+    "riotIdGameName": "Player2",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 2098.0630832500756,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Galio19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Illaoi19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_KSante19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Yuumi19",
+      "itemNames": [
+       "DA_Artifact_EternalPact",
+       "DA_VoidStaff",
+       "DA_ArchangelsStaff"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Lucian19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Garen19",
+      "itemNames": [
+       "DA_SteraksGage",
+       "DA_GargoyleStoneplate",
+       "DA_SteraksGage"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Leona19",
+      "itemNames": [
+       "DA_SunfireCape",
+       "DA_WarmogsArmor",
+       "DA_AdaptiveHelm"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_19_Ahri",
+      "itemNames": [
+       "DA_RabadonsDeathcap",
+       "DA_SpearOfShojin",
+       "DA_JeweledGauntlet"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Smeech19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 4,
+      "tier": 1
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Hitmaker19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_Bodyguard19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Frontman19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Choreographer19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Encore19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_Heartsteel19",
+      "num_units": 1,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 5
+     },
+     {
+      "name": "DA_Illbeats19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_KDA19",
+      "num_units": 4,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 7
+     },
+     {
+      "name": "DA_Manager19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Mosher19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Jazz19",
+      "num_units": 3,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Garen19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     }
+    ],
+    "win": true
+   },
+   {
+    "gold_left": 20,
+    "last_round": 34,
+    "level": 9,
+    "placement": 3,
+    "players_eliminated": 0,
+    "puuid": "puuid-player3",
+    "riotIdGameName": "Player3",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 2035.296167794615,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Olaf19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Samira19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Yorick19",
+      "itemNames": [
+       "DA_Component_ChainVest",
+       "DA_SpiritVisage"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Taric19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Zac19",
+      "itemNames": [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Graves19",
+      "itemNames": [
+       "DA_HandOfJustice",
+       "DA_GiantSlayer",
+       "DA_LastWhisper"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Vayne19",
+      "itemNames": [
+       "DA_GuinsoosRageblade",
+       "DA_GiantSlayer",
+       "DA_InfinityEdge"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_TwistedFate19",
+      "itemNames": [
+       "DA_SpearOfShojin"
+      ],
+      "name": "",
+      "rarity": 4,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Rell19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 4,
+      "tier": 1
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Renegade19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_DemonVision19",
+      "num_units": 2,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Juggernaut19",
+      "num_units": 4,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_OceanSong19",
+      "num_units": 3,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Pentakill19",
+      "num_units": 2,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Trickshot19",
+      "num_units": 3,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Virtuosos19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_TwistedFate19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     },
+     {
+      "name": "DA_Rell19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     },
+     {
+      "name": "DA_RnB19",
+      "num_units": 1,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 2
+     }
+    ],
+    "win": true
+   },
+   {
+    "gold_left": 1,
+    "last_round": 34,
+    "level": 9,
+    "placement": 4,
+    "players_eliminated": 0,
+    "puuid": "puuid-player4",
+    "riotIdGameName": "Player4",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 2035.296167794615,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Galio19",
+      "itemNames": [
+       "DA_BrambleVest",
+       "DA_Crownguard"
+      ],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Pyke19",
+      "itemNames": [
+       "DA_Deathblade",
+       "DA_LastWhisper",
+       "DA_Artifact_InfinityForce"
+      ],
+      "name": "",
+      "rarity": 4,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Alistar19",
+      "itemNames": [
+       "DA_WarmogsArmor",
+       "DA_ProtectorsVow",
+       "DA_IonicSpark"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Bard19",
+      "itemNames": [
+       "DA_Morellonomicon",
+       "DA_SpearOfShojin"
+      ],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Swain19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Aurora19",
+      "itemNames": [
+       "DA_StrikersFlail",
+       "DA_NashorsTooth",
+       "DA_BlueBuff"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Mel19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Locke19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Graves19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 3,
+      "tier": 1
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Arcanist19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Renegade19",
+      "num_units": 3,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Frontman19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_DemonVision19",
+      "num_units": 3,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_IonicSpark19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_OceanSong19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Swiftstriker19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Jazz19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_RnB19",
+      "num_units": 1,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_Alistar19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     }
+    ],
+    "win": true
+   },
+   {
+    "gold_left": 13,
+    "last_round": 33,
+    "level": 9,
+    "placement": 5,
+    "players_eliminated": 0,
+    "puuid": "puuid-player5",
+    "riotIdGameName": "Player5",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 1958.1087041459978,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Olaf19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Taric19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Gnar19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Vayne19",
+      "itemNames": [
+       "DA_GuinsoosRageblade",
+       "DA_KrakensFury",
+       "DA_InfinityEdge"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Zac19",
+      "itemNames": [
+       "DA_Evenshroud",
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Yorick19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Pyke19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 4,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Graves19",
+      "itemNames": [
+       "DA_HandOfJustice",
+       "DA_Bloodthirster",
+       "DA_GiantSlayer"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_TwistedFate19",
+      "itemNames": [
+       "DA_RabadonsDeathcap",
+       "DA_SpearOfShojin"
+      ],
+      "name": "",
+      "rarity": 4,
+      "tier": 2
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Renegade19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_DemonVision19",
+      "num_units": 3,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Juggernaut19",
+      "num_units": 4,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_OceanSong19",
+      "num_units": 3,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Pentakill19",
+      "num_units": 3,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Trickshot19",
+      "num_units": 3,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_TwistedFate19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     }
+    ],
+    "win": false
+   },
+   {
+    "gold_left": 40,
+    "last_round": 31,
+    "level": 8,
+    "placement": 6,
+    "players_eliminated": 0,
+    "puuid": "puuid-player6",
+    "riotIdGameName": "Player6",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 1853.241024672985,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Kennen19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Senna19",
+      "itemNames": [
+       "DA_SpearOfShojin",
+       "DA_SpearOfShojin",
+       "DA_InfinityEdge"
+      ],
+      "name": "",
+      "rarity": 2,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Ekko19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Yasuo19",
+      "itemNames": [
+       "DA_HandOfJustice",
+       "DA_LastWhisper",
+       "DA_Quicksilver"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Amumu19",
+      "itemNames": [
+       "DA_GargoyleStoneplate",
+       "DA_WarmogsArmor",
+       "DA_GargoyleStoneplate"
+      ],
+      "name": "",
+      "rarity": 2,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Yone19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_MissFortune19",
+      "itemNames": [
+       "DA_Component_RecurveBow"
+      ],
+      "name": "",
+      "rarity": 4,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Akali_TrueDamage19",
+      "itemNames": [
+       "DA_JeweledGauntlet",
+       "DA_Morellonomicon"
+      ],
+      "name": "",
+      "rarity": 4,
+      "tier": 1
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Hitmaker19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_Bodyguard19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Juggernaut19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Heartsteel19",
+      "num_units": 1,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 5
+     },
+     {
+      "name": "DA_Mosher19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Prodigy19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_TrueDamage19",
+      "num_units": 5,
+      "style": 4,
+      "tier_current": 2,
+      "tier_total": 6
+     },
+     {
+      "name": "DA_Amumu19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     },
+     {
+      "name": "DA_Collab19",
+      "num_units": 2,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_MissFortune19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     },
+     {
+      "name": "DA_Akali_TrueDamage19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     }
+    ],
+    "win": false
+   },
+   {
+    "gold_left": 0,
+    "last_round": 27,
+    "level": 8,
+    "placement": 7,
+    "players_eliminated": 0,
+    "puuid": "puuid-player7",
+    "riotIdGameName": "Player7",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 1629.8211879841983,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Illaoi19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Galio19",
+      "itemNames": [
+       "DA_Bloodthirster"
+      ],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Yuumi19",
+      "itemNames": [
+       "DA_VoidStaff",
+       "DA_RedBuff",
+       "DA_JeweledGauntlet"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Lucian19",
+      "itemNames": [
+       "DA_GuinsoosRageblade"
+      ],
+      "name": "",
+      "rarity": 1,
+      "tier": 1
+     },
+     {
+      "character_id": "DA_Garen19",
+      "itemNames": [
+       "DA_SteraksGage",
+       "DA_ProtectorsVow",
+       "DA_Crownguard"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_19_Ahri",
+      "itemNames": [
+       "DA_BlueBuff",
+       "DA_RabadonsDeathcap",
+       "DA_HextechGunblade"
+      ],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Leona19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 3,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_KSante19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Hitmaker19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_Bodyguard19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Frontman19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Choreographer19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_Encore19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 2
+     },
+     {
+      "name": "DA_Heartsteel19",
+      "num_units": 1,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 5
+     },
+     {
+      "name": "DA_Illbeats19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_KDA19",
+      "num_units": 4,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 7
+     },
+     {
+      "name": "DA_Manager19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Jazz19",
+      "num_units": 2,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Garen19_UniqueTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     }
+    ],
+    "win": false
+   },
+   {
+    "gold_left": 0,
+    "last_round": 23,
+    "level": 6,
+    "placement": 8,
+    "players_eliminated": 0,
+    "puuid": "puuid-player8",
+    "riotIdGameName": "Player8",
+    "riotIdTagline": "EUW",
+    "time_eliminated": 1382.9175652600825,
+    "total_damage_to_players": 0,
+    "units": [
+     {
+      "character_id": "DA_Lillia19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Seraphine19_Indie",
+      "itemNames": [
+       "DA_Morellonomicon",
+       "DA_Component_TearOfTheGoddess"
+      ],
+      "name": "",
+      "rarity": 1,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Jax19",
+      "itemNames": [
+       "DA_SpearOfShojin",
+       "DA_TitansResolve",
+       "DA_Bloodthirster"
+      ],
+      "name": "",
+      "rarity": 1,
+      "tier": 3
+     },
+     {
+      "character_id": "DA_Nasus19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 1,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_Kennen19",
+      "itemNames": [],
+      "name": "",
+      "rarity": 0,
+      "tier": 2
+     },
+     {
+      "character_id": "DA_KSante19",
+      "itemNames": [
+       "DA_SteadfastHeart",
+       "DA_AdaptiveHelm",
+       "DA_SteraksGage"
+      ],
+      "name": "",
+      "rarity": 2,
+      "tier": 2
+     }
+    ],
+    "traits": [
+     {
+      "name": "DA_Bodyguard19",
+      "num_units": 5,
+      "style": 2,
+      "tier_current": 2,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_EDM19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 1
+     },
+     {
+      "name": "DA_Heartsteel19",
+      "num_units": 1,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 5
+     },
+     {
+      "name": "DA_KDA19",
+      "num_units": 3,
+      "style": 1,
+      "tier_current": 1,
+      "tier_total": 7
+     },
+     {
+      "name": "DA_Swiftstriker19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 4
+     },
+     {
+      "name": "DA_TrueDamage19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 6
+     },
+     {
+      "name": "DA_Virtuosos19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 3
+     },
+     {
+      "name": "DA_Seraphine19_RisingStarTrait",
+      "num_units": 1,
+      "style": 3,
+      "tier_current": 1,
+      "tier_total": 1
+     },
+     {
+      "name": "DA_Collab19",
+      "num_units": 1,
+      "style": 0,
+      "tier_current": 0,
+      "tier_total": 2
+     }
+    ],
+    "win": false
+   }
+  ],
+  "product_id": "teamfighttactics",
+  "queueId": 1100,
+  "queue_id": 1100,
+  "tft_game_type": "standard",
+  "tft_set_core_name": "TFTSet19",
+  "tft_set_number": 19
+ }
+}

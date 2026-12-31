@@ -58,7 +58,7 @@ class TraitView:
     id: str
     name: str
     units: int = 0
-    style: int = 0  # 1 bronze, 2 silver, 3 gold, 4+ prismatic
+    style: int = 0  # Riot's style: 1 bronze, 2 silver, 3 unique (one-champion trait), 4 gold, 5 prismatic
 
 
 @dataclass
@@ -151,7 +151,7 @@ def build_ladder(server: str, players: list[tuple[str, Rank | None, str]]) -> La
 # ---------------------------------------------------------------- text embeds (fallback)
 
 MEDALS = {1: "🥇", 2: "🥈", 3: "🥉"}
-STYLE_NAMES = {1: "bronze", 2: "silver", 3: "gold"}
+STYLE_NAMES = {1: "bronze", 2: "silver", 4: "gold", 5: "prismatic"}  # 3 is a one-champion "unique" trait
 
 
 def _stars(n: int) -> str:
@@ -222,7 +222,8 @@ MUTED = (154, 160, 166)
 COST_COLORS = {1: (128, 128, 128), 2: (17, 178, 136), 3: (32, 122, 199), 4: (196, 64, 218), 5: (255, 185, 59)}
 EXTRA_COST = (230, 80, 80)  # special units (cost 6+)
 STAR_COLORS = {1: (176, 120, 80), 2: (190, 200, 210), 3: (255, 205, 70)}
-STYLE_COLORS = {1: (160, 113, 94), 2: (124, 143, 146), 3: (189, 154, 56), 4: (110, 200, 230)}
+# Checked against real matches: unique traits (style 3) are always 1/1, gold is style 4.
+STYLE_COLORS = {1: (160, 113, 94), 2: (124, 143, 146), 3: (204, 118, 52), 4: (189, 154, 56), 5: (110, 200, 230)}
 TIER_COLORS = {
     "IRON": (107, 94, 87), "BRONZE": (165, 112, 74), "SILVER": (154, 164, 175), "GOLD": (212, 168, 69),
     "PLATINUM": (58, 168, 160), "EMERALD": (47, 176, 106), "DIAMOND": (108, 141, 245),
@@ -287,7 +288,7 @@ def _trait_chips(draw, image, icons, traits: list[TraitView], x0: int, y: int, f
         if x + width > WIDTH - PAD:
             x, y = x0, y + chip_h + 12
         draw.rounded_rectangle((x, y, x + width, y + chip_h), radius=10, fill=PANEL)
-        _hexagon(draw, x + 22, y + chip_h / 2, 19, STYLE_COLORS.get(t.style, STYLE_COLORS[4] if t.style > 3 else PANEL))
+        _hexagon(draw, x + 22, y + chip_h / 2, 19, STYLE_COLORS.get(t.style, STYLE_COLORS[5] if t.style > 5 else PANEL))
         icon = _icon(icons, ("trait", t.id), 26)
         if icon:
             image.paste(icon, (x + 9, y + 9), icon)
@@ -391,7 +392,7 @@ def render_profile(card: ProfileCard, icons: dict) -> bytes:
     y += 160
     if card.top_traits:
         draw.text((PAD, y), "Most played traits", font=small, fill=MUTED)
-        _trait_chips(draw, image, icons, [TraitView(t.id, t.name, 0, 3) for t in card.top_traits], PAD, y + 34, small)
+        _trait_chips(draw, image, icons, [TraitView(t.id, t.name, 0, 4) for t in card.top_traits], PAD, y + 34, small)
     draw.text((WIDTH - PAD, height - PAD), f"Last {s.games} ranked game{'s' if s.games != 1 else ''}", font=small, fill=MUTED, anchor="rd")
     return _png(image)
 
